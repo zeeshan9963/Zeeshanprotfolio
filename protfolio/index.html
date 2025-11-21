@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeeshan Ijaz - Portfolio</title>
+
+  <!-- Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+   
+  <aside class="sidebar">
+    <h2>Zeeshan<span>Folio</span></h2>
+    <nav>
+      <ul>
+        <li><button onclick="showSection('hero')"><i class="fas fa-home"></i> Home</button></li>
+        <li><button onclick="showSection('about')"><i class="fas fa-user"></i> About</button></li>
+        <li><button onclick="showSection('skills')"><i class="fas fa-cogs"></i> Skills</button></li>
+        <li><button onclick="showSection('resume')"><i class="fas fa-file-alt"></i> Resume</button></li>
+        <li><button onclick="showSection('projects')"><i class="fas fa-project-diagram"></i> Projects</button></li>
+        <li><button onclick="showSection('contact')"><i class="fas fa-envelope"></i> Contact</button></li>
+      </ul>
+    </nav>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/kh.zeeshan12345/" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/Kh_zeeshan._.0" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://linkedin.com/in/zeeshan-ijaz2" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <main class="hero content-section active" id="hero">
+    <div class="hero-text">
+      <h1>Zeeshan <span>Ijaz</span></h1>
+      <h2>I'm a <span class="typed-text"></span></h2>
+      <p>
+        I am a Computer Science student passionate about technology and innovation. I have
+        a strong understanding of programming languages like C, C++, Python, Java, and
+        HTML, and I'm always learning more. In addition to my studies, I’ve built a successful
+        career in e-commerce, especially with Amazon dropshipping. I specialize in listing
+        optimization, product sourcing, and managing Seller Central operations. I’m eager to
+        use my technical skills and e-commerce experience to explore new opportunities.
+      </p>
+      <div class="hero-buttons">
+        <button onclick="showSection('skills')" class="btn primary">View My Skills</button>
+        <button onclick="showSection('contact')" class="btn secondary">Get In Touch</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="profile.jpg" alt="Zeeshan Ijaz" />
+    </div>
+  </main>
+
+ <section id="about" class="content-section">
+  <h2>About Me</h2>
+  <p>
+    Hello! I'm Zeeshan Ijaz, a passionate tech enthusiast and developer. I'm pursuing an Associate Degree in Computer Science from Minhaj University and currently working with Ecomwhizz, focusing on e-commerce strategies, sourcing, and automation. I aim to blend technical knowledge with business insights to create impactful solutions.
+  </p>
+
+  <!-- Personal Information with Animation -->
+  <div class="about-details">
+    <p><strong>Name:</strong> Zeeshan Ijaz</p>
+    <p><strong>Father Name:</strong> Khawaja Muhammad Ijaz</p>
+    <p><strong>CNIC:</strong> 35202-XXXXXXX-X</p>
+    <p><strong>Location:</strong> Lahore, Pakistan</p>
+    <p><strong>Permanent Location:</strong> Muzzaffarabad Azad Kashmir</p>
+    <p><strong>Address:</strong> House No. 193 Block 6 A2, Township, Lahore</p>
+  </div>
+</section>
+  <!-- Skills Section -->
+  <section id="skills" class="content-section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML/CSS</li>
+      <li>DATABASE</li>
+      <li>Seller Centre Handle</li>
+      <li>Android Studio (Java)</li>
+      <li>C/C++</li>
+      <li>E-commerce Product Hunting</li>
+      <li>Basic Python (Linear,Logistic,SVM,Random,Forest,Regression & classfication,NN,CNN)</li>
+    </ul>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="content-section">
+    <h2>Resume</h2>
+    <p>You can download my resume below:</p>
+    <a href="resume.pdf" class="btn primary" download>
+      <i class="fas fa-download"></i> Download Resume
+    </a>
+  </section>
+
+  <!-- Projects Section -->
+  <!-- Projects Section -->
+<section id="projects" class="content-section">
+  <h2>Projects</h2>
+
+ <div class="project-card">
+  <h3>Tic Tac Toe Tournament Mode</h3>
+  <p>An advanced Android game with tournament mode, animations, scoreboard, AI difficulty, and undo feature.</p>
+  <a href="https://drive.google.com/file/d/1Uh-jtKkS4Kdsdv6QXoyoiCGxqOv-XTAo/view?usp=sharing" class="btn primary" target="_blank">
+    <i class="fas fa-download"></i> Download APK
+  </a>
+</div>
+    
+
+  <!-- Python Machine Learning Project -->
+  
+  <div class="project-card">
+  <h3>Salary Prediction in Python</h3>
+  <p>A machine learning model that predicts salary based on years of experience using Linear Regression. Implemented using Python with training data, model fitting, and prediction output.</p>
+  <a href="salary%20data.py" class="btn primary" download>
+    <i class="fas fa-external-link-alt"></i> Download Demo
+  </a>
+</div>
+
+<div class="project-card">
+  <h3>Diabetes Prediction in Python</h3>
+  <p>A machine learning model that predicts whether a patient has diabetes using various medical attributes. Built using Python and trained with classification algorithms.</p>
+  <a href="https://drive.google.com/uc?export=download&id=YOUR_FILE_ID" class="btn primary" target="_blank">
+    <i class="fas fa-download"></i> Download Code
+  </a>
+</div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content-section">
+    <h2>Contact</h2>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:zeeshan1offical@gmail.com">zeeshan1offical@gmail.com</a></p>
+    <p><i class="fas fa-phone"></i> 03496545402</p>
+    <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/zeeshan-ijaz2" target="_blank">linkedin.com/in/zeeshan-ijaz2</a></p>
+  </section>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="script.js"></script>
+</body>
+</html>
